@@ -1,0 +1,20 @@
+Aerial Cube Trainer
+9|Basic aerial control: dodge the incoming obstacles without leaving the cube.
+0|Start course|aerialcube_start
+0|Stop course|aerialcube_stop
+0|Reset run|aerialcube_reset
+9|Locking
+0|Lock position (rotation free)|aerialcube_lock_position
+0|Lock position + rotation|aerialcube_lock_pose
+0|Lock in cube center|aerialcube_lock_center
+0|Save current position as lock target|aerialcube_save_position
+0|Unlock|aerialcube_unlock
+1|Pause obstacles while locked|aerialcube_lock_pauses_obstacles
+9|Difficulty
+4|Obstacle speed (uu/s)|aerialcube_obstacle_speed|200|3000
+4|Seconds between obstacles|aerialcube_spawn_interval|0.5|5
+4|Speed growth per dodge|aerialcube_speed_growth|0|100
+4|Cube half-size (uu)|aerialcube_cube_half_size|300|1500
+1|Hover assist (cancel gravity)|aerialcube_hover_assist
+1|Reset car to center on hit|aerialcube_reset_on_hit
+1|Enabled|aerialcube_enabled
